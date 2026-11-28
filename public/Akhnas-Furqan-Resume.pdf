@@ -1,0 +1,48 @@
+
+
+A K HNA S  FUR Q AN 
+AI Engineer Intern  |  Python Backend & LLM-Assisted Systems 
+Lahore, Pakistan  |  +92 316 4259493  |  akhnasfurqanabid@gmail.com 
+github.com/AkhnasFurqan-Dev  |  linkedin.com/in/akhnas-furqan  |  akhnas-furqan.vercel.app 
+P R O F E S S I O N A L   S U M M A R Y 
+Computer Science undergraduate with practical Python backend experience, a software engineering internship, and 
+independently developed LLM-assisted software. Built workflows combining local model inference, structured editorial 
+review, and document generation. Strong OOP, DSA, database, and problem-solving fundamentals; interested in AI agents, 
+ML fundamentals, and dependable AI-integrated services. 
+ 
+T E C H N I C A L   S K I L L S 
+Languages: Python, SQL, C++, C#, JavaScript 
+AI & Automation: LLM-assisted workflows, Ollama / local model integration, prompt design, human-in-the-loop review; 
+familiarity with Agentic AI, AI agents, and Machine Learning fundamentals 
+Backend: Django, Django REST Framework, FastAPI, REST APIs, JWT, role-based access control 
+Databases & Tools: PostgreSQL, MySQL, SQLite, Docker, Git/GitHub, pytest, OpenAPI/Swagger 
+ 
+E X P E R I E N C E 
+Software Engineering Intern  |  Folium AI (Folium Technologies), Lahore Jul – Sep 2026 
+• Worked with Python, Django, and Django REST Framework through mentored backend development and application/API 
+exercises. 
+• Practiced modular design, database-backed workflows, debugging, and Git-based development. 
+ 
+S E L E C T E D   P R O J E C T S 
+Newsroom – Local AI-Assisted Publishing Application  |  Repository 2026 
+Independent project  |  Python, Ollama, local LLMs 
+• Developed a local-first Windows application supporting configurable LLM-assisted drafting through local Ollama models, 
+editorial review, and newspaper edition preparation. 
+• Organized multi-step source, story, article, and job workflows with review checkpoints, diagnostics, versioned PDF/e-
+paper editions, and local data storage. 
+• Packaged the application with a Windows installer and product documentation; designed AI output to remain subject to 
+human editorial approval. 
+Role-Based Student Management API  |  Repository 2026 
+Django REST Framework, PostgreSQL, JWT, Docker 
+• Built REST endpoints for admin, teacher, and student workflows, with JWT authentication, role-based permissions, 
+course management, and enrollments. 
+• Used PostgreSQL, Docker Compose, OpenAPI documentation, and automated authentication/permission tests. 
+Recipe Management REST API  |  Repository 2026 
+Python, Django REST Framework, PostgreSQL 
+• Implemented authenticated CRUD operations, ingredient/tag filtering, image uploads, user data isolation, and API tests. 
+ 
+E D U C A T I O N 
+BS Computer Science  |  The University of Lahore 2024 – 2028 
+Currently in 6th semester 
+Relevant Coursework: Object-Oriented Programming, Data Structures & Algorithms, Database Systems, Design & Analysis of 
+Algorithms, Software Engineering, AI Concepts 
