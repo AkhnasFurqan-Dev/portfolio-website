@@ -1,48 +1,100 @@
-
-
-A K HNA S  FUR Q AN 
-AI Engineer Intern  |  Python Backend & LLM-Assisted Systems 
-Lahore, Pakistan  |  +92 316 4259493  |  akhnasfurqanabid@gmail.com 
-github.com/AkhnasFurqan-Dev  |  linkedin.com/in/akhnas-furqan  |  akhnas-furqan.vercel.app 
-P R O F E S S I O N A L   S U M M A R Y 
-Computer Science undergraduate with practical Python backend experience, a software engineering internship, and 
-independently developed LLM-assisted software. Built workflows combining local model inference, structured editorial 
-review, and document generation. Strong OOP, DSA, database, and problem-solving fundamentals; interested in AI agents, 
-ML fundamentals, and dependable AI-integrated services. 
- 
-T E C H N I C A L   S K I L L S 
-Languages: Python, SQL, C++, C#, JavaScript 
-AI & Automation: LLM-assisted workflows, Ollama / local model integration, prompt design, human-in-the-loop review; 
-familiarity with Agentic AI, AI agents, and Machine Learning fundamentals 
-Backend: Django, Django REST Framework, FastAPI, REST APIs, JWT, role-based access control 
-Databases & Tools: PostgreSQL, MySQL, SQLite, Docker, Git/GitHub, pytest, OpenAPI/Swagger 
- 
-E X P E R I E N C E 
-Software Engineering Intern  |  Folium AI (Folium Technologies), Lahore Jul – Sep 2026 
-• Worked with Python, Django, and Django REST Framework through mentored backend development and application/API 
-exercises. 
-• Practiced modular design, database-backed workflows, debugging, and Git-based development. 
- 
-S E L E C T E D   P R O J E C T S 
-Newsroom – Local AI-Assisted Publishing Application  |  Repository 2026 
-Independent project  |  Python, Ollama, local LLMs 
-• Developed a local-first Windows application supporting configurable LLM-assisted drafting through local Ollama models, 
-editorial review, and newspaper edition preparation. 
-• Organized multi-step source, story, article, and job workflows with review checkpoints, diagnostics, versioned PDF/e-
-paper editions, and local data storage. 
-• Packaged the application with a Windows installer and product documentation; designed AI output to remain subject to 
-human editorial approval. 
-Role-Based Student Management API  |  Repository 2026 
-Django REST Framework, PostgreSQL, JWT, Docker 
-• Built REST endpoints for admin, teacher, and student workflows, with JWT authentication, role-based permissions, 
-course management, and enrollments. 
-• Used PostgreSQL, Docker Compose, OpenAPI documentation, and automated authentication/permission tests. 
-Recipe Management REST API  |  Repository 2026 
-Python, Django REST Framework, PostgreSQL 
-• Implemented authenticated CRUD operations, ingredient/tag filtering, image uploads, user data isolation, and API tests. 
- 
-E D U C A T I O N 
-BS Computer Science  |  The University of Lahore 2024 – 2028 
-Currently in 6th semester 
-Relevant Coursework: Object-Oriented Programming, Data Structures & Algorithms, Database Systems, Design & Analysis of 
-Algorithms, Software Engineering, AI Concepts 
+%PDF-1.4
+%����
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6938 >>
+stream
+0.100 0.150 0.220 rg BT /F2 23.0 Tf 1 0 0 1 44.0 750.0 Tm (AKHNAS FURQAN) Tj ET
+0.070 0.420 0.490 rg BT /F2 9.0 Tf 1 0 0 1 44.0 730.0 Tm (AI ENGINEER INTERN  |  PYTHON BACKEND & LLM-ASSISTED SYSTEMS) Tj ET
+0.350 0.410 0.480 rg BT /F1 8.1 Tf 1 0 0 1 44.0 713.0 Tm (Lahore, Pakistan  |  +92 316 4259493  |  akhnasfurqanabid@gmail.com) Tj ET
+0.350 0.410 0.480 rg BT /F1 8.1 Tf 1 0 0 1 44.0 700.0 Tm (github.com/AkhnasFurqan-Dev  |  linkedin.com/in/akhnas-furqan  |  akhnas-furqan.vercel.app) Tj ET
+0.070 0.420 0.490 RG 1.2 w 44.0 688.0 m 568.0 688.0 l S
+0.070 0.420 0.490 rg BT /F2 9.2 Tf 1 0 0 1 44.0 669.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.820 0.860 0.880 RG 0.5 w 145.0 671.0 m 568.0 671.0 l S
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 44.0 655.0 Tm (Computer Science undergraduate with practical Python backend experience, a software engineering internship, and) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 44.0 644.5 Tm (independently developed LLM-assisted software. Built workflows combining local model inference, structured editorial) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 44.0 634.0 Tm (review, and document generation. Strong OOP, DSA, database, and problem-solving fundamentals; interested in AI) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 44.0 623.5 Tm (agents, ML fundamentals, and dependable AI-integrated services.) Tj ET
+0.070 0.420 0.490 rg BT /F2 9.2 Tf 1 0 0 1 44.0 608.0 Tm (TECHNICAL SKILLS) Tj ET
+0.820 0.860 0.880 RG 0.5 w 145.0 610.0 m 568.0 610.0 l S
+0.100 0.150 0.220 rg BT /F1 8.0 Tf 1 0 0 1 44.0 594.0 Tm (Languages: Python, SQL, C++, C#, JavaScript) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.0 Tf 1 0 0 1 44.0 584.4 Tm (AI & Automation: LLM-assisted workflows, Ollama / local model integration, prompt design, human-in-the-loop review;) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.0 Tf 1 0 0 1 44.0 574.8 Tm (familiarity with Agentic AI, AI agents, and Machine Learning fundamentals) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.0 Tf 1 0 0 1 44.0 565.2 Tm (Backend: Django, Django REST Framework, FastAPI, REST APIs, JWT, role-based access control) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.0 Tf 1 0 0 1 44.0 555.6 Tm (Databases & Tools: PostgreSQL, MySQL, SQLite, Docker, Git/GitHub, pytest, OpenAPI/Swagger) Tj ET
+0.070 0.420 0.490 rg BT /F2 9.2 Tf 1 0 0 1 44.0 541.0 Tm (EXPERIENCE) Tj ET
+0.820 0.860 0.880 RG 0.5 w 145.0 543.0 m 568.0 543.0 l S
+0.100 0.150 0.220 rg BT /F2 8.6 Tf 1 0 0 1 44.0 527.0 Tm (Software Engineering Intern  |  Folium AI \(Folium Technologies\), Lahore) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 475.0 527.0 Tm (Jul \226 Sep 2026) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 515.0 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 515.0 Tm (Worked with Python, Django, and Django REST Framework through mentored backend development and application/API) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 504.8 Tm (exercises.) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 494.6 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 494.6 Tm (Practiced modular design, database-backed workflows, debugging, and Git-based development.) Tj ET
+0.070 0.420 0.490 rg BT /F2 9.2 Tf 1 0 0 1 44.0 479.4 Tm (SELECTED PROJECTS) Tj ET
+0.820 0.860 0.880 RG 0.5 w 145.0 481.4 m 568.0 481.4 l S
+0.100 0.150 0.220 rg BT /F2 8.6 Tf 1 0 0 1 44.0 465.4 Tm (Newsroom \227 Local AI-Assisted Publishing Application) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 532.0 465.4 Tm (2026) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 44.0 454.4 Tm (Independent project  |  Python, Ollama, local LLMs) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 443.4 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 443.4 Tm (Developed a local-first Windows application for configurable LLM-assisted drafting with local Ollama models,) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 433.2 Tm (editorial review, and newspaper edition preparation.) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 423.0 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 423.0 Tm (Organized source, story, article, and job workflows with review checkpoints, diagnostics, versioned PDF/e-paper) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 412.8 Tm (editions, and local data storage.) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 402.6 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 402.6 Tm (Packaged the application with a Windows installer and product documentation; kept AI output subject to human) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 392.4 Tm (editorial approval.) Tj ET
+0.100 0.150 0.220 rg BT /F2 8.6 Tf 1 0 0 1 44.0 382.2 Tm (Role-Based Student Management API) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 532.0 382.2 Tm (2026) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 44.0 371.2 Tm (Django REST Framework, PostgreSQL, JWT, Docker) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 360.2 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 360.2 Tm (Built REST endpoints for admin, teacher, and student workflows with JWT authentication, role-based permissions,) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 350.0 Tm (course management, and enrollments.) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 339.8 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 339.8 Tm (Used PostgreSQL, Docker Compose, OpenAPI documentation, and automated authentication/permission tests.) Tj ET
+0.100 0.150 0.220 rg BT /F2 8.6 Tf 1 0 0 1 44.0 329.6 Tm (Recipe Management REST API) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 532.0 329.6 Tm (2026) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 44.0 318.6 Tm (Python, Django REST Framework, PostgreSQL) Tj ET
+0.070 0.420 0.490 rg BT /F2 8.5 Tf 1 0 0 1 48.0 307.6 Tm (\225) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 307.6 Tm (Implemented authenticated CRUD operations, ingredient/tag filtering, image uploads, user data isolation, and) Tj ET
+0.100 0.150 0.220 rg BT /F1 8.2 Tf 1 0 0 1 59.0 297.4 Tm (API tests.) Tj ET
+0.070 0.420 0.490 rg BT /F2 9.2 Tf 1 0 0 1 44.0 283.2 Tm (EDUCATION) Tj ET
+0.820 0.860 0.880 RG 0.5 w 145.0 285.2 m 568.0 285.2 l S
+0.100 0.150 0.220 rg BT /F2 8.6 Tf 1 0 0 1 44.0 269.2 Tm (BS Computer Science  |  The University of Lahore) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.8 Tf 1 0 0 1 479.0 269.2 Tm (2024 \226 2028) Tj ET
+0.350 0.410 0.480 rg BT /F1 7.9 Tf 1 0 0 1 44.0 258.2 Tm (Currently in 6th semester) Tj ET
+0.100 0.150 0.220 rg BT /F1 7.8 Tf 1 0 0 1 44.0 247.2 Tm (Relevant Coursework: Object-Oriented Programming, Data Structures & Algorithms, Database Systems, Design & Analysis) Tj ET
+0.100 0.150 0.220 rg BT /F1 7.8 Tf 1 0 0 1 44.0 237.7 Tm (of Algorithms, Software Engineering, AI Concepts) Tj ET
+0.820 0.860 0.880 RG 0.5 w 44.0 30.0 m 568.0 30.0 l S
+0.350 0.410 0.480 rg BT /F1 7.0 Tf 1 0 0 1 44.0 17.0 Tm (AKHNAS FURQAN  |  RESUME) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7446
+%%EOF
