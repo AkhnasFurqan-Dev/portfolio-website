@@ -1,44 +1,12 @@
-import { Navigation } from "@/components/navigation";
-import { HeroSection } from "@/components/hero-section";
-import { AboutSection } from "@/components/about-section";
-import { SkillsSection } from "@/components/skills-section";
-import { ProjectsSection } from "@/components/projects-section";
-import { EducationSection } from "@/components/education-section";
-import { ContactSection } from "@/components/contact-section";
-import { Footer } from "@/components/footer";
-
-export default function Home() {
-  return (
-    <>
-      <Navigation />
-
-      <main className="relative overflow-hidden">
-        <section id="home">
-          <HeroSection />
-        </section>
-
-        <section id="about">
-          <AboutSection />
-        </section>
-
-        <section id="skills">
-          <SkillsSection />
-        </section>
-
-        <section id="projects">
-          <ProjectsSection />
-        </section>
-
-        <section id="education">
-          <EducationSection />
-        </section>
-
-        <section id="contact">
-          <ContactSection />
-        </section>
-      </main>
-
-      <Footer />
-    </>
-  );
-}
+import Header from '../components/site-header';
+import Footer from '../components/site-footer';
+import {projects,github} from '../lib/projects';
+export default function Home(){return <><a className="skip" href="#main">Skip to content</a><div className="shell"><Header/><main id="main">
+<section className="hero"><div className="hero-main"><p className="eyebrow">Software developer · Lahore, Pakistan</p><h1>Akhnas<br/>Furqan<span>.</span></h1><p className="intro">Computer Science student focused on backend development, databases, and desktop applications.</p><div className="hero-actions"><a className="button" href="#work">View selected work <span>↓</span></a><a className="text-link" href="mailto:akhnasfurqanabid@gmail.com">Get in touch <span>↗</span></a></div></div><aside className="portrait-block"><div className="portrait-frame"><img src="/portrait.jpeg" alt="Akhnas Furqan" width="500" height="600"/></div><div className="portrait-caption"><span>Currently</span><p>BS Computer Science<br/>The University of Lahore</p><span className="year">2024 — 2028</span></div></aside></section>
+<div className="profile-strip"><span>Backend & application development</span><span>Python / Django / PostgreSQL</span><a href="/Akhnas-Furqan-Resume.pdf" download>Download résumé ↓</a></div>
+<section id="work" className="work section"><div className="section-heading"><div><p className="eyebrow">01 / Selected projects</p><h2>Work</h2></div><a className="text-link" href={github} target="_blank" rel="noreferrer">All repositories ↗</a></div>
+<div className="project-list">{projects.map(p=><a className="project-row" key={p.slug} href={'/projects/'+p.slug}><span className="project-number">{p.number}</span><div><p className="eyebrow">{p.category}</p><h3>{p.title}</h3><p>{p.description}</p><div className="inline-stack">{p.stack.join(' / ')}</div></div><span className="row-arrow" aria-hidden="true">↗</span></a>)}</div><div className="additional"><span>Also on GitHub</span><a href={github+'/Inventory-Management-System'} target="_blank" rel="noreferrer">Inventory Management ↗</a><a href={github+'/to-do-list-app'} target="_blank" rel="noreferrer">To-Do Desktop App ↗</a></div></section>
+<section id="background" className="background section"><div><p className="eyebrow">02 / Background</p><h2>Experience<br/>& education</h2><p className="section-note">My work spans REST APIs, relational data, and applications built around practical workflows.</p></div><div><article className="history"><div className="history-meta"><span>Experience</span><span>Jul — Sep 2026</span></div><h3>Software Engineering Intern</h3><p className="institution">Folium AI · Lahore</p><p>Worked with Python, Django, and Django REST Framework in a mentored backend development environment. Applied database-backed API concepts, debugging, modular programming, and source control.</p></article><article className="history"><div className="history-meta"><span>Education</span><span>2024 — 2028 · Expected</span></div><h3>BS Computer Science</h3><p className="institution">The University of Lahore</p><p>Coursework in object-oriented programming, data structures and algorithms, database systems, software engineering, and AI concepts.</p></article></div></section>
+<section className="skills section"><div className="section-heading"><div><p className="eyebrow">03 / Technical skills</p><h2>Tools & technologies</h2></div></div><div className="skills-grid">{[['Languages','Python, C++, C#, SQL, JavaScript, HTML, CSS'],['Backend','Django, Django REST Framework, FastAPI, REST APIs, JWT, RBAC'],['Data','PostgreSQL, MySQL, SQLite, normalization, indexing'],['Development','Git, GitHub, Docker, pytest, OpenAPI, Ollama']].map(([title,body])=><div key={title}><h3>{title}</h3><p>{body}</p></div>)}</div></section>
+<section id="contact" className="contact section"><div><p className="eyebrow">04 / Contact</p><h2>Contact</h2><p>For software development opportunities<br/>and project enquiries.</p></div><div className="contact-links"><a className="email" href="mailto:akhnasfurqanabid@gmail.com">akhnasfurqanabid@gmail.com <span>↗</span></a><div><a href={github} target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/akhnas-furqan/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="/Akhnas-Furqan-Resume.pdf" target="_blank" rel="noreferrer">View résumé ↗</a></div></div></section>
+</main><Footer/></div></>}

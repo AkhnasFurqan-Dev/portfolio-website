@@ -1,0 +1,1 @@
+export default function Footer(){return <footer><span>© 2026 Akhnas Furqan</span><span>Lahore, Pakistan</span><a href="https://github.com/AkhnasFurqan-Dev" target="_blank" rel="noreferrer">GitHub ↗</a></footer>}

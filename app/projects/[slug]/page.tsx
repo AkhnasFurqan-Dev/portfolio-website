@@ -1,0 +1,8 @@
+import {notFound} from 'next/navigation';
+import Header from '../../../components/site-header';
+import Footer from '../../../components/site-footer';
+import {projects,github} from '../../../lib/projects';
+export function generateStaticParams(){return projects.map(p=>({slug:p.slug}))}
+export const dynamicParams=false;
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const p=projects.find(p=>p.slug===slug);return {title:p?`${p.title} | Akhnas Furqan`:'Project not found',description:p?.description}}
+export default async function Project({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const p=projects.find(p=>p.slug===slug);if(!p)notFound();const next=projects[(projects.indexOf(p)+1)%projects.length];return <div className="shell"><Header/><main className="detail"><a className="text-link" href="/#work">← Selected work</a><div className="detail-heading"><p className="eyebrow">{p.category}</p><h1>{p.title}</h1><p className="detail-intro">{p.description}</p><div className="tags">{p.stack.map(t=><span key={t}>{t}</span>)}</div><a className="button" href={github+'/'+p.repo} target="_blank" rel="noreferrer">View repository ↗</a></div><section className="detail-section"><h2>Overview</h2><p>{p.overview}</p></section><section className="detail-section"><h2>Project scope</h2><div>{p.features.map(([heading,body])=><article className="feature" key={heading}><h3>{heading}</h3><p>{body}</p></article>)}</div></section><div className="project-bottom"><a href="/#work">← All work</a><a href={'/projects/'+next.slug}>Next: {next.title} →</a></div></main><Footer/></div>}
